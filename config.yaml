@@ -6,6 +6,6 @@ theme:
   border: "#d0d7de"
   code_bg: "#f6f8fa"
   bright: "#0b1220"
-  font: "'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
-  font_import: "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+  font: "'Source Sans 3', Calibri, Arial, Helvetica, sans-serif"
+  font_import: "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap"
   padding: "0.5in 0.6in"
